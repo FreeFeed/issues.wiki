@@ -1,6 +1,3 @@
-PR review workflow
-------------------
-
 After you have pushed your branch, create a PR.
 
 To invite others to review your changes, mark it with [needs review] label. Reviewing should not commence before this label is set to let people tweak their PR first.
