@@ -14,4 +14,4 @@ Releases are branched from **stable** branch and are merged into **release** bra
 Branch mapping for freefeed-react-client:
 * unstable - george.freefeed.net
 * stable - candy.freefeed.net
-* release - freefeed.net
+* release - beta.freefeed.net
