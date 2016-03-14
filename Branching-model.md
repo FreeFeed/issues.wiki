@@ -3,12 +3,13 @@ Used branches:
 * stable
 * release
 
-Controversial changes, untested fixes and new features go to `unstable`.
+Controversial changes, untested fixes and new features go to feature-branches, which are merged into **unstable**. Additional per-feature fixes go to these feature-branches and are re-merged into **unstable** again. Once stabilization happens, feature-branch is merged into **stable** and has to be closed.
 
-Trivial fixes and tested changes from unstable go to `stable`.
+Unstable is never directly merged into **stable**.
 
-Tested code from stable goes into `release`.
+Trivial fixes and tested changes are merged directly into **stable**. This branch is a candidate for the next release.
 
+Releases are branched from **stable** branch and are merged into **release** branch.
 
 Branch mapping for freefeed-react-client:
 * unstable - george.freefeed.net
